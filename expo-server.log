@@ -1,0 +1,11 @@
+Starting project at C:\Users\barre\OneDrive\Desktop\Desarrollo-app-mobile\demo-01
+Using src/app as the root directory for Expo Router.
+React Compiler enabled
+Starting Metro Bundler
+
+Waiting on http://localhost:8081
+
+Logs for your project will appear below.
+λ Bundled 48365ms node_modules\expo\node_modules\@expo\cli\node_modules\@expo\router-server\node\render.js (1329 modules)
+Web Bundled 50190ms node_modules\expo-router\entry.js (1289 modules)
+UnexpectedServerError

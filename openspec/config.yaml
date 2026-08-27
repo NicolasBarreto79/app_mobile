@@ -1,0 +1,45 @@
+schema: spec-driven
+
+context: |
+  Tech stack: Expo 54, React Native 0.81.5, React 19.1.0, Expo Router 6, and TypeScript 5.9 in strict mode.
+  Architecture: File-based routes in src/app, reusable components in src/components, hooks in src/hooks, and shared tokens in src/constants. Platform-specific web implementations use .web.tsx files.
+  Targets: Android, iOS, and static web.
+  Package manager: npm with package-lock.json.
+  Testing: No unit, integration, E2E, or coverage runner is configured. TypeScript checking is available and verified. The declared Expo lint entry point is incomplete because ESLint and a project configuration are not installed.
+  Style: Function components, kebab-case component and hook filenames, colocated StyleSheet.create definitions, @/ import aliases, and default exports for Expo Router route files.
+
+testing:
+  strict_tdd: false
+  test_command: ""
+  type_check_command: '.\node_modules\.bin\tsc.cmd --noEmit'
+  coverage_command: ""
+  coverage_threshold: 0
+
+rules:
+  proposal:
+    - Define intent, scope, non-goals, risks, rollback, and measurable success criteria.
+  specs:
+    - Use RFC 2119 keywords for normative behavior.
+    - Express scenarios with GIVEN, WHEN, THEN, and AND steps.
+  design:
+    - Document architecture decisions and their rationale.
+    - Keep changes compatible with Expo SDK 54 unless an SDK upgrade is explicitly in scope.
+  tasks:
+    - Group work by phase and use hierarchical numbering.
+    - Preserve verification work as pending until evidence is recorded.
+  apply:
+    guidelines:
+      - Follow existing project patterns and keep navigation and dependency changes out of scope unless specified.
+      - Run the TypeScript check after source changes.
+    tdd: false
+    test_command: ""
+  verify:
+    test_command: ""
+    build_command: '.\node_modules\.bin\tsc.cmd --noEmit'
+    coverage_threshold: 0
+    guidelines:
+      - Record automated behavioral coverage as unavailable while no runner is configured.
+      - Use an interactive Expo device or simulator session for runtime, responsive, and accessibility scenarios.
+  archive:
+    - Archive only after verification is complete.
+    - Warn before merging destructive deltas.

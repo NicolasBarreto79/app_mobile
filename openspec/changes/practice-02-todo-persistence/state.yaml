@@ -1,0 +1,23 @@
+schema: spec-driven-change
+change: practice-02-todo-persistence
+artifactStore: hybrid
+status: active
+artifactPaths:
+  proposal: proposal.md
+  specs:
+    - specs/todo-persistence-practice/spec.md
+  design: design.md
+  tasks: tasks.md
+  applyProgress: engram:sdd/practice-02-todo-persistence/apply-progress
+  verifyReport: verify-report.md
+phases:
+  proposal: complete
+  spec: complete
+  design: complete
+  tasks: complete
+  apply: complete
+  verify: pending
+  archive: pending
+nextRecommended: verify
+blockedReasons:
+  - Interactive Android, iOS, and web verification for task 3.3 remains pending.

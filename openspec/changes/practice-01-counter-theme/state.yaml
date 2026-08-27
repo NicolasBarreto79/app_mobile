@@ -1,0 +1,15 @@
+schema: spec-driven-change
+change: practice-01-counter-theme
+artifactStore: hybrid
+status: active
+phases:
+  proposal: complete
+  spec: complete
+  design: complete
+  tasks: complete
+  apply: complete
+  verify: pending
+  archive: pending
+nextRecommended: verify
+blockedReasons:
+  - Verification tasks 3.2 and 3.3 require an interactive Expo device or simulator session.
